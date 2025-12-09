@@ -1,0 +1,196 @@
+body {
+    font-family: arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    background: #444;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0,.1);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: #fff;
+    margin-top: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #1e1e1e, #3b3b3b);
+    background: white;
+    color: black;
+    padding-bottom: 50px;
+}
+
+/* CABECERA */
+header {
+    background: #222;
+    padding: 30px;
+    text-align: center;
+    color: #ffda79;
+    border-bottom: 3px solid #ffda79;
+}
+
+/* NAV */
+nav {
+    background: #333;
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #ffda79;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: white;
+    transform: scale(1.1);
+}
+
+/* TARJETAS */
+.card {
+    background: #2c2c2c;
+    color: white;
+    margin: 30px auto;
+    width: 80%;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(5-px);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: #ffda79;
+    border-top: 3px solid #ffda79;
+    margin-top: 40px;
+}
+
+/* ANIMACIONES */
+.fade-in {
+    animation: slideDown 0.9 ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; } 
+}
+
+@keyframes slideDown {
+    from{
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+nav ul li a {
+    color: black;
+    background: #ffda79;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.card h2 {
+    color: white;
+}
+
+section {
+    background: white;
+    padding: 20px 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+form input:focus,
+form textarea:focus {
+    box-shadow: 0 0 5px #ffda79;
+}
+
+form button {
+    background: #ffda79;
+    color: #222;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0,3s;
+}
+
+form button:hover {
+    background: #ffc700;
+    transform: scale(1.05);
+}
